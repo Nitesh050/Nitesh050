@@ -8,31 +8,11 @@ CSE undergrad at VIT Vellore (Bioinformatics specialisation, graduating 2028).
 I work on backend systems and applied LLM infrastructure: retrieval pipelines,
 agent orchestration, and the unglamorous plumbing that makes them reliable.
 
-## 🔨 What I'm building
-
-**[SureShot](https://github.com/Nitesh050/SureShot)** is security scanning where the
-hard problem is triage, not detection.
-
-Semgrep and Trivy already find plenty. The trouble is what comes back: hundreds of
-findings, most of them noise, and no good way to tell which ones matter. SureShot
-runs those scanners and puts an LLM triage layer in front of the results, so what
-reaches you is the subset worth acting on.
-
-Built as a real system rather than a portfolio piece:
-
-- Python 3.12, `uv` workspace monorepo, Pydantic v2 domain models
-- Multi-tenant from the schema up, not bolted on later
-- Control plane / data plane separation, with API, worker, and scheduler as distinct services
-- Transactional outbox for reliable event delivery
-- Prompt injection defense and secret redaction at adapter boundaries
-- Degraded-not-failed semantics: a partial scan returns partial results instead of nothing
-
-In active development. The domain and engine packages are in place, and the services are next.
-
-## 📂 Other projects
+## 📂 Projects
 
 | Project | What it is |
 |---|---|
+| **[SureShot](https://github.com/Nitesh050/SureShot)** | LLM-triaged security scanning: runs Semgrep and Trivy, fingerprints findings, and puts an LLM triage layer in front so only the findings worth fixing reach you. `uv` monorepo with a multi-tenant schema, separate API / worker / scheduler services, and a transactional outbox. *(WIP)* |
 | **[RAG PDF Analyzer](https://github.com/Nitesh050/rag-pdf-analyzer)** | Local-first chat over PDFs and web pages with page-level citations. Docling ingestion, hybrid search (ChromaDB + BM25 with RRF and optional reranking), Ollama behind FastAPI. Evaluated on a 64-question golden set: **0.94** right-page@5 and **0.96** answer correctness. |
 | **[Lockless Adaptive Scheduler](https://github.com/Nitesh050/lockless-adaptive-scheduler)** | Lock-free Java task scheduler on per-worker SPSC queues that switches scheduling strategy at runtime. **18.9% faster** than the best fixed strategy on shifting workloads, with 710/710 runs free of lost or duplicated tasks. |
 | **[SafeHaven](https://github.com/Nitesh050/safehaven)** | Flood-response decision support for Bihar's Kosi floods: hourly risk grids, safe routing, and relief-camp siting. Deterministic engine with an LLM interface. *(WIP)* |
