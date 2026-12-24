@@ -15,7 +15,6 @@ agent orchestration, and the unglamorous plumbing that makes them reliable.
 | **[SureShot](https://github.com/Nitesh050/SureShot)** | LLM-triaged security scanning: runs Semgrep and Trivy, fingerprints findings, and puts an LLM triage layer in front so only the findings worth fixing reach you. `uv` monorepo with a multi-tenant schema, separate API / worker / scheduler services, and a transactional outbox. *(WIP)* |
 | **[RAG PDF Analyzer](https://github.com/Nitesh050/rag-pdf-analyzer)** | Local-first chat over PDFs and web pages with page-level citations. Docling ingestion, hybrid search (ChromaDB + BM25 with RRF and optional reranking), Ollama behind FastAPI. Evaluated on a 64-question golden set: **0.94** right-page@5 and **0.96** answer correctness. |
 | **[Lockless Adaptive Scheduler](https://github.com/Nitesh050/lockless-adaptive-scheduler)** | Lock-free Java task scheduler on per-worker SPSC queues that switches scheduling strategy at runtime. **18.9% faster** than the best fixed strategy on shifting workloads, with 710/710 runs free of lost or duplicated tasks. |
-| **[SafeHaven](https://github.com/Nitesh050/safehaven)** | Flood-response decision support for any city or state: hourly risk grids, safe routing, and relief-camp siting. Deterministic engine with an LLM interface. *(WIP)* |
 | **[E-Commerce Platform](https://github.com/Nitesh050/ecommerce-platform)** | React storefront on an Express + MySQL API with JWT auth, a server-side cart, and a relational order schema. |
 
 ## 💼 Experience
