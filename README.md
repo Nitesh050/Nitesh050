@@ -39,7 +39,7 @@
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" />
 <img src="https://img.shields.io/badge/Ollama-000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-<img src="https://img.shields.io/badge/Local_LLMs-Qwen_·_Llama_·_Gemma-6E40C9?style=flat-square" alt="Local LLMs: Qwen, Llama, Gemma" />
+<img src="https://img.shields.io/badge/Local_LLMs-Qwen_·_Llama-6E40C9?style=flat-square" alt="Local LLMs: Qwen, Llama" />
 <img src="https://img.shields.io/badge/Agent_Orchestration-6E40C9?style=flat-square" alt="Agent orchestration" />
 
 **Retrieval & RAG**
