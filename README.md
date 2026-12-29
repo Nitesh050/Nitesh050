@@ -19,7 +19,6 @@
 - 🤖 I'm an **AI engineer** who builds LLM systems that hold up in production: **retrieval pipelines**, **agent orchestration**, and the serving and reliability plumbing around them.
 - 📏 I measure what I ship. My RAG work comes with golden eval sets and retrieval metrics, not just demos.
 - 🔒 I like running models **locally** (Ollama) and keeping answers grounded with citations.
-- 🌱 Currently building **SureShot**, which uses an LLM to triage security-scanner findings.
 
 ---
 
@@ -58,6 +57,7 @@
 
 **Evaluation**
 <br>
+<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangSmith" />
 <img src="https://img.shields.io/badge/Golden_Eval_Sets-0E8A16?style=flat-square" alt="Golden eval sets" />
 <img src="https://img.shields.io/badge/Retrieval_Metrics-Recall@k-0E8A16?style=flat-square" alt="Retrieval metrics: recall at k" />
 <img src="https://img.shields.io/badge/Answer_Correctness-0E8A16?style=flat-square" alt="Answer correctness" />
@@ -104,7 +104,7 @@
 | Project | What it does | Highlights |
 |---|---|---|
 | **[RAG PDF Analyzer](https://github.com/Nitesh050/rag-pdf-analyzer)** | Local-first chat over PDFs and web pages, with **page-level citations**. | Docling ingestion · hybrid search (ChromaDB + BM25, RRF, optional reranking) · Ollama behind FastAPI · **0.94** right-page@5 and **0.96** answer correctness on a 64-question golden set |
-| **[SureShot](https://github.com/Nitesh050/SureShot)** *(WIP)* | **LLM-triaged security scanning.** Runs Semgrep and Trivy, fingerprints findings, and lets an LLM triage layer surface only the ones worth fixing. | `uv` monorepo · multi-tenant schema · separate API / worker / scheduler services · transactional outbox |
+| **[SureShot](https://github.com/Nitesh050/SureShot)** | **LLM-triaged security scanning.** Runs Semgrep and Trivy, fingerprints findings, and lets an LLM triage layer surface only the ones worth fixing. | `uv` monorepo · multi-tenant schema · separate API / worker / scheduler services · transactional outbox |
 
 ### ⚙️ Systems & infrastructure
 
